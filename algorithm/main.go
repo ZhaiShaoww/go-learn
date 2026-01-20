@@ -49,9 +49,23 @@ func doublePointer() {
 	// res := slid_window.MinimumLengthSubarray([]int{1,1,1,1,1,1,1,1}, 11)
 	// fmt.Println(res)
 
-	// 1004. 
-	res := slid_window.MaximumNumberOfConsecutive1s111([]int{1,1,1,0,0,0,1,1,1,1,0}, 2)
+	// 1004. 最大连续1的个数 III
+	// res := slid_window.MaximumNumberOfConsecutive1s111([]int{1,1,1,0,0,0,1,1,1,1,0}, 2)
 	// res := slid_window.MaximumNumberOfConsecutive1s111([]int{0,0,1,1,0,0,1,1,1,0,1,1,0,0,0,1,1,1,1}, 3)
+
+	// 424. 替换后的最长重复字符
+	// res := slid_window.TheLastDuplicateCharacterAfterReplaceMent("ABAB", 2)
+	// res := slid_window.TheLastDuplicateCharacterAfterReplaceMent("AABABBA", 1)
+	// fmt.Println(res)
+
+	// 904. 水果成篮
+	// res := slid_window.FruitBucket([]int{1,2,3})
+	// res := slid_window.FruitBucket([]int{0,1,2,2})
+	// res := slid_window.FruitBucket([]int{1,2,3,2,2})
+	// fmt.Println(res)
+
+	// 239. 滑动窗口最大值
+	res := slid_window.MaxSlidWindowValue([]int{1,3,-1,-3,5,3,6,7}, 3)
 	fmt.Println(res)
 }	
 
