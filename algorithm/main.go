@@ -4,6 +4,7 @@ import (
 	"fmt"
 
 	// "www.github.com/algorithm/double_pointer"
+	"www.github.com/algorithm/binary_tree"
 	"www.github.com/algorithm/slid_window"
 )
 
@@ -65,10 +66,35 @@ func doublePointer() {
 	// fmt.Println(res)
 
 	// 239. 滑动窗口最大值
-	res := slid_window.MaxSlidWindowValue([]int{1,3,-1,-3,5,3,6,7}, 3)
+	res := slid_window.MaxSlidWindowValue([]int{1, 3, -1, -3, 5, 3, 6, 7}, 3)
 	fmt.Println(res)
-}	
+}
+
+// 二叉树
+func binaryTree() {
+	// 构造二叉树 [1, 2, 2, nil, 3, nil, 4]，使用 -1 表示 nil
+	// root := binary_tree.BuildTree([]int{1, 2, 2, -1, 3, -1, 4})
+	root := binary_tree.BuildTree([]int{4,2,7,1,3,6,9})
+
+	// res := []int{}
+	// 二叉树遍历
+	// binary_tree.PreorderTraversal(root, &res)
+	// binary_tree.InorderTraversal(root, &res)
+	// binary_tree.PostOrderTraversal(root, &res)
+	// binary_tree.LevelOrderTraversal(root, &res)
+	// binary_tree.DepthLevelOrderTraversal(root, &res)
+
+	// 二叉树最小深度
+	// res := binary_tree.MinimumDepthBinaryTree(root)
+
+	// 反转二叉树
+	binary_tree.ReverseBinaryTree(root)
+	res := []int{}
+	binary_tree.LevelOrderTraversal(root, &res)
+	fmt.Println(res)
+}
 
 func main() {
-	doublePointer()
+	// doublePointer()
+	binaryTree()
 }
