@@ -12,5 +12,6 @@ func interfaceDemo() {
 }
 
 func main() {
-	interfaceDemo()
+	// interfaceDemo()
+	grammer_advance.ConcurrentDemo()
 }
